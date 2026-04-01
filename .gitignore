@@ -1,0 +1,20 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Type checker and test caches
+.mypy_cache/
+.pytest_cache/
+
+# IDE/editor folders
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
